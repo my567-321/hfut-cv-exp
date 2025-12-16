@@ -1,0 +1,9 @@
+# 模型文件
+*.pt
+__pycache__/
+# 防止datasets文件夹过大
+datasets/
+# MNIST
+MNIST-120k
+# yolo模型文件
+*.pt
